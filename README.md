@@ -1,5 +1,7 @@
 # ESP32-C3 SM ASF
 
+（MD内容由AI提供）
+
 基于 ESP32-C3 的 Steam 在线状态维持固件（Rust + ESP-IDF 6.1）。
 
 固件在设备本地完成 Steam 新版认证与 CM 登录，不依赖电脑端脚本；提供 Web 仪表盘用于配网、查看状态与修改配置。
